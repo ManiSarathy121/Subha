@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subha Muhurtham · Brahmin Matrimony</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Mukta:wght@300;400;500;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FBF4E6;
+  --ivory-2:#F5EAD3;
+  --maroon:#7A1230;
+  --maroon-deep:#5A0C24;
+  --gold:#C29A3B;
+  --gold-soft:#D9B860;
+  --marigold:#E0922F;
+  --ink:#2B1712;
+  --ink-soft:#5C4438;
+  --line:rgba(122,18,48,.14);
+  --shadow:0 18px 40px -22px rgba(90,12,36,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Mukta',sans-serif;
+  color:var(--ink);
+  background:var(--ivory);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+/* kolam dot texture */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(122,18,48,.07) 1.4px, transparent 1.4px);
+  background-size:26px 26px;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:600;line-height:1.12;color:var(--maroon)}
+a{color:inherit;text-decoration:none}
+.script{font-family:'Yatra One',cursive;font-weight:400}
+
+/* ---------- HEADER ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,244,230,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;flex:none}
+.brand .name{font-family:'Fraunces',serif;font-size:1.42rem;font-weight:600;color:var(--maroon);letter-spacing:.3px;line-height:1}
+.brand .sub{font-size:.66rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
+nav ul{display:flex;gap:30px;list-style:none}
+nav ul a{font-size:.92rem;font-weight:500;color:var(--ink-soft);position:relative;padding:4px 0}
+nav ul a:hover{color:var(--maroon)}
+nav ul a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .25s}
+nav ul a:hover::after{width:100%}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:none;
+  font-family:'Mukta',sans-serif;font-weight:600;font-size:.92rem;border-radius:40px;
+  padding:11px 24px;transition:transform .18s, box-shadow .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--maroon),var(--maroon-deep));color:#fff;box-shadow:0 10px 24px -12px rgba(90,12,36,.8)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(90,12,36,.9)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:var(--maroon-deep)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;border:1.5px solid var(--maroon);color:var(--maroon)}
+.btn-ghost:hover{background:var(--maroon);color:#fff}
+.menu-toggle{display:none;background:none;border:none;font-size:1.6rem;color:var(--maroon);cursor:pointer}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;padding:70px 0 80px;overflow:hidden}
+.hero .mandala{
+  position:absolute;right:-160px;top:-80px;width:560px;height:560px;opacity:.16;z-index:0;
+  animation:spin 90s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.74rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:18px}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(2.5rem,5vw,3.9rem);font-weight:600;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--marigold)}
+.hero p.lead{font-size:1.12rem;color:var(--ink-soft);max-width:520px;margin-bottom:30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.trust{display:flex;gap:30px;flex-wrap:wrap}
+.trust .stat .num{font-family:'Fraunces',serif;font-size:1.7rem;color:var(--maroon);font-weight:600}
+.trust .stat .lbl{font-size:.8rem;color:var(--ink-soft);letter-spacing:.5px}
+
+/* hero card */
+.hero-card{
+  background:#fff;border-radius:26px;padding:30px;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;
+}
+.hero-card .ribbon{position:absolute;top:18px;right:-6px;background:var(--marigold);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:1px;padding:5px 16px;border-radius:4px 0 0 4px}
+.hero-card h3{font-size:1.25rem;margin-bottom:4px}
+.hero-card .tag{font-size:.82rem;color:var(--gold);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:18px}
+.qs-field{margin-bottom:14px}
+.qs-field label{display:block;font-size:.78rem;font-weight:600;color:var(--ink-soft);margin-bottom:5px;letter-spacing:.4px}
+.qs-field select,.qs-field input{
+  width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;
+  font-family:'Mukta',sans-serif;font-size:.92rem;background:var(--ivory);color:var(--ink);
+}
+.qs-field select:focus,.qs-field input:focus{outline:none;border-color:var(--gold)}
+.qs-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* ---------- SECTION SHELL ---------- */
+section{padding:74px 0;position:relative;z-index:1}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 46px}
+.sec-head .eyebrow{justify-content:center}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.7rem);margin-bottom:12px}
+.sec-head p{color:var(--ink-soft);font-size:1.05rem}
+.divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px auto 0;color:var(--gold)}
+.divider span{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.divider .lotus{font-size:1.1rem}
+
+/* ---------- PROFILES ---------- */
+#profiles{background:linear-gradient(180deg,transparent,rgba(245,234,211,.5))}
+.filters{
+  display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:36px;
+  background:#fff;padding:18px;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)
+}
+.filters select{
+  padding:10px 14px;border:1.5px solid var(--line);border-radius:30px;background:var(--ivory);
+  font-family:'Mukta';font-size:.88rem;color:var(--ink);cursor:pointer;font-weight:500
+}
+.filters select:focus{outline:none;border-color:var(--gold)}
+.profile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.pcard{
+  background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 12px 30px -20px rgba(90,12,36,.4);transition:transform .25s, box-shadow .25s;cursor:pointer;
+}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 26px 44px -24px rgba(90,12,36,.6)}
+.pcard .avatar{height:150px;display:flex;align-items:center;justify-content:center;position:relative}
+.pcard .avatar.f{background:linear-gradient(135deg,#F3D9C9,#E8B6A0)}
+.pcard .avatar.m{background:linear-gradient(135deg,#D9E2D0,#B9C9A8)}
+.pcard .avatar .init{font-family:'Fraunces',serif;font-size:2.6rem;color:#fff;font-weight:600;text-shadow:0 2px 8px rgba(0,0,0,.18)}
+.pcard .id-badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.85);color:var(--maroon);font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.5px}
+.pcard .verified{position:absolute;top:10px;right:10px;background:var(--maroon);color:#fff;font-size:.66rem;font-weight:600;padding:3px 9px;border-radius:20px;display:flex;align-items:center;gap:4px}
+.pcard .body{padding:16px 18px 20px}
+.pcard h4{font-size:1.12rem;margin-bottom:2px;color:var(--ink)}
+.pcard .meta{font-size:.84rem;color:var(--ink-soft);margin-bottom:12px}
+.pcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{font-size:.72rem;background:var(--ivory-2);color:var(--ink-soft);padding:4px 10px;border-radius:20px;font-weight:500}
+.chip.gold{background:rgba(194,154,59,.18);color:#8a6a1c}
+.pcard .foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px}
+.pcard .foot .loc{font-size:.82rem;color:var(--ink-soft)}
+.pcard .foot button{font-size:.8rem;font-weight:600;color:var(--maroon);background:none;border:none;cursor:pointer}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:40px}
+
+/* ---------- MATCHING ENGINE ---------- */
+#matching{background:radial-gradient(120% 90% at 50% 0%,rgba(122,18,48,.06),transparent)}
+.match-shell{background:#fff;border-radius:28px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.match-top{background:linear-gradient(135deg,var(--maroon),var(--maroon-deep));color:#fff;padding:26px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.match-top h3{color:#fff;font-size:1.5rem}
+.match-top p{color:rgba(255,255,255,.78);font-size:.9rem}
+.match-top .om{font-size:2.4rem;opacity:.5;font-family:'Fraunces'}
+.match-body{padding:30px 32px 36px}
+.partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.partner{background:var(--ivory);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.partner h4{font-size:1.1rem;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.partner .who{font-size:.78rem;color:var(--gold);text-transform:uppercase;letter-spacing:1.5px;font-weight:700;margin-bottom:16px}
+.partner.bride h4 .dot{width:12px;height:12px;border-radius:50%;background:#E8B6A0}
+.partner.groom h4 .dot{width:12px;height:12px;border-radius:50%;background:#B9C9A8}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.8rem;font-weight:600;color:var(--ink-soft);margin-bottom:5px}
+.field select,.field input{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;font-family:'Mukta';font-size:.92rem;background:#fff;color:var(--ink)}
+.field select:focus,.field input:focus{outline:none;border-color:var(--gold)}
+.match-actions{text-align:center;margin-top:28px}
+
+/* RESULT */
+.result{margin-top:34px;display:none;animation:fade .5s ease}
+.result.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.result-top{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:var(--ivory);border-radius:20px;padding:26px;border:1px solid var(--line)}
+.gauge{position:relative;width:170px;height:170px;flex:none}
+.gauge .score{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.gauge .score b{font-family:'Fraunces';font-size:2.6rem;color:var(--maroon);line-height:1}
+.gauge .score small{font-size:.78rem;color:var(--ink-soft);letter-spacing:1px}
+.verdict h3{font-size:1.7rem;margin-bottom:6px}
+.verdict p{color:var(--ink-soft);font-size:.96rem}
+.verdict .pill{display:inline-block;margin-top:10px;font-size:.82rem;font-weight:700;padding:6px 16px;border-radius:30px}
+
+.koota-list{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.koota{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.koota .kh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px}
+.koota .kh .kn{font-weight:600;color:var(--ink);font-size:.95rem}
+.koota .kh .kn small{display:block;font-size:.72rem;color:var(--ink-soft);font-weight:400}
+.koota .kh .kv{font-family:'Fraunces';font-weight:600;font-size:1.05rem;color:var(--maroon)}
+.koota .bar{height:7px;background:var(--ivory-2);border-radius:10px;overflow:hidden}
+.koota .bar i{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,var(--gold-soft),var(--gold));transition:width .8s ease}
+.koota.dosha .bar i{background:linear-gradient(90deg,#e08a8a,#c0392b)}
+.koota .note{font-size:.74rem;color:var(--ink-soft);margin-top:6px}
+
+.dosha-flags{margin-top:20px;display:flex;flex-direction:column;gap:10px}
+.flag{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;border-radius:12px;font-size:.88rem}
+.flag.ok{background:rgba(120,160,90,.13);color:#3f5a22}
+.flag.warn{background:rgba(192,57,43,.12);color:#a02c1d}
+.flag .ic{font-size:1.1rem;line-height:1.4}
+
+.disclaimer{margin-top:22px;font-size:.8rem;color:var(--ink-soft);background:var(--ivory);border-left:3px solid var(--gold);padding:13px 16px;border-radius:0 10px 10px 0}
+
+/* ---------- FEATURES ---------- */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.feat{background:#fff;border-radius:20px;padding:30px 26px;border:1px solid var(--line);box-shadow:0 12px 30px -22px rgba(90,12,36,.4);transition:transform .25s}
+.feat:hover{transform:translateY(-5px)}
+.feat .ic{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,rgba(194,154,59,.2),rgba(224,146,47,.2));display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:16px}
+.feat h4{font-size:1.18rem;margin-bottom:8px}
+.feat p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- TARIFF ---------- */
+#tariff{background:linear-gradient(180deg,rgba(245,234,211,.5),transparent)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;align-items:stretch}
+.plan{background:#fff;border-radius:22px;padding:30px 28px;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative}
+.plan.featured{border:2px solid var(--gold);transform:scale(1.03)}
+.plan.featured .pop{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--marigold);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:1px;padding:5px 18px;border-radius:30px}
+.plan h4{font-size:1.3rem;margin-bottom:4px}
+.plan .price{font-family:'Fraunces';font-size:2.3rem;color:var(--maroon);font-weight:600;margin:8px 0}
+.plan .price span{font-size:1rem;color:var(--ink-soft);font-weight:400}
+.plan .dur{font-size:.84rem;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:18px}
+.plan ul{list-style:none;margin-bottom:24px;flex:1}
+.plan ul li{font-size:.9rem;color:var(--ink-soft);padding:7px 0;border-bottom:1px dashed var(--line);display:flex;gap:9px}
+.plan ul li::before{content:"✦";color:var(--gold);font-size:.8rem}
+.plan .btn{width:100%;justify-content:center}
+
+/* ---------- REGISTER CTA ---------- */
+#register{background:linear-gradient(135deg,var(--maroon),var(--maroon-deep));color:#fff;border-radius:0}
+#register .sec-head h2{color:#fff}
+#register .sec-head p{color:rgba(255,255,255,.8)}
+#register .eyebrow{color:var(--gold-soft)}
+.reg-form{max-width:760px;margin:0 auto;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:34px;backdrop-filter:blur(6px)}
+.reg-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.reg-grid .full{grid-column:1/-1}
+.reg-form label{display:block;font-size:.8rem;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:5px}
+.reg-form input,.reg-form select{width:100%;padding:12px 14px;border:1.5px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(255,255,255,.1);color:#fff;font-family:'Mukta';font-size:.92rem}
+.reg-form input::placeholder{color:rgba(255,255,255,.5)}
+.reg-form input:focus,.reg-form select:focus{outline:none;border-color:var(--gold-soft);background:rgba(255,255,255,.16)}
+.reg-form select option{color:var(--ink)}
+.reg-form .btn{margin-top:8px}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--maroon-deep);color:rgba(255,255,255,.75);padding:56px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+footer h5{font-family:'Fraunces';color:#fff;font-size:1.05rem;margin-bottom:16px}
+footer .brand .name{color:#fff}
+footer ul{list-style:none}
+footer ul li{padding:5px 0;font-size:.9rem}
+footer ul li a:hover{color:var(--gold-soft)}
+footer .desc{font-size:.9rem;margin-top:14px;max-width:280px}
+.foot-bot{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;text-align:center;font-size:.84rem;color:rgba(255,255,255,.55)}
+
+/* ---------- MODAL ---------- */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(43,23,18,.6);display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+.modal.show{display:flex;animation:fade .3s}
+.modal-card{background:var(--ivory);border-radius:24px;max-width:520px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.modal-hero{padding:30px;display:flex;gap:20px;align-items:center;position:relative}
+.modal-hero.f{background:linear-gradient(135deg,#F3D9C9,#E8B6A0)}
+.modal-hero.m{background:linear-gradient(135deg,#D9E2D0,#B9C9A8)}
+.modal-hero .av{width:88px;height:88px;border-radius:50%;background:rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-size:2.2rem;color:#fff;flex:none}
+.modal-hero h3{color:var(--ink);font-size:1.5rem}
+.modal-hero .mid{font-size:.84rem;color:var(--maroon);font-weight:600}
+.modal-close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.5);border:none;width:34px;height:34px;border-radius:50%;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+.modal-detail{padding:26px 30px 30px}
+.detail-row{display:grid;grid-template-columns:140px 1fr;padding:9px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.detail-row .k{color:var(--ink-soft);font-weight:600}
+.detail-row .v{color:var(--ink)}
+.modal-detail .btn{width:100%;justify-content:center;margin-top:22px}
+
+@media(max-width:880px){
+  nav ul{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:var(--ivory);padding:20px 24px;gap:16px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  .menu-toggle{display:block}
+  .nav .btn-primary{display:none}
+  .hero-grid,.partner-grid,.result-top,.koota-list,.reg-grid,.foot-grid{grid-template-columns:1fr}
+  .gauge{margin:0 auto}
+  .foot-grid{gap:28px}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand">
+      <svg class="mark" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="23" stroke="#C29A3B" stroke-width="1.5"/>
+        <path d="M24 6c4 6 4 10 0 14-4-4-4-8 0-14Z" fill="#7A1230"/>
+        <path d="M24 42c-4-6-4-10 0-14 4 4 4 8 0 14Z" fill="#7A1230"/>
+        <path d="M6 24c6-4 10-4 14 0-4 4-8 4-14 0Z" fill="#C29A3B"/>
+        <path d="M42 24c-6-4-10-4-14 0 4 4 8 4 14 0Z" fill="#C29A3B"/>
+        <circle cx="24" cy="24" r="4" fill="#E0922F"/>
+      </svg>
+      <div>
+        <div class="name">Subha Muhurtham</div>
+        <div class="sub">Brahmin Matrimony</div>
+      </div>
+    </a>
+    <nav>
+      <ul id="navlist">
+        <li><a href="#profiles" onclick="closeNav()">Profiles</a></li>
+        <li><a href="#matching" onclick="closeNav()">Horoscope Match</a></li>
+        <li><a href="#features" onclick="closeNav()">Features</a></li>
+        <li><a href="#tariff" onclick="closeNav()">Tariff</a></li>
+        <li><a href="#register" onclick="closeNav()">Register</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-primary" onclick="document.getElementById('register').scrollIntoView()">Free Registration</button>
+    <button class="menu-toggle" onclick="document.getElementById('navlist').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding-top:54px">
+  <svg class="mandala" viewBox="0 0 200 200">
+    <g fill="none" stroke="#7A1230" stroke-width="1">
+      <circle cx="100" cy="100" r="95"/><circle cx="100" cy="100" r="74"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="26"/>
+    </g>
+    <g fill="#C29A3B">
+      <!-- petals -->
+      <g id="petal"><ellipse cx="100" cy="30" rx="9" ry="22"/></g>
+    </g>
+    <g fill="#C29A3B">
+      <ellipse cx="100" cy="22" rx="8" ry="20"/><ellipse cx="100" cy="178" rx="8" ry="20"/>
+      <ellipse cx="22" cy="100" rx="20" ry="8"/><ellipse cx="178" cy="100" rx="20" ry="8"/>
+      <ellipse cx="45" cy="45" rx="8" ry="18" transform="rotate(45 45 45)"/>
+      <ellipse cx="155" cy="45" rx="8" ry="18" transform="rotate(-45 155 45)"/>
+      <ellipse cx="45" cy="155" rx="8" ry="18" transform="rotate(-45 45 155)"/>
+      <ellipse cx="155" cy="155" rx="8" ry="18" transform="rotate(45 155 155)"/>
+    </g>
+    <circle cx="100" cy="100" r="12" fill="#E0922F"/>
+  </svg>
+
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Trusted by Brahmin families since 1998</span>
+      <h1>Sacred unions, matched with <em>tradition &amp; precision</em>.</h1>
+      <p class="lead">An exclusive matrimony service for Iyer, Iyengar, Madhwa, Smartha &amp; all Brahmin communities — with authentic, astrologer-verified <strong>horoscope matching</strong> at its heart.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="document.getElementById('register').scrollIntoView()">Create Free Profile</button>
+        <button class="btn btn-ghost" onclick="document.getElementById('matching').scrollIntoView()">★ Check Porutham</button>
+      </div>
+      <div class="trust">
+        <div class="stat"><div class="num">42,000+</div><div class="lbl">Verified profiles</div></div>
+        <div class="stat"><div class="num">9,500+</div><div class="lbl">Marriages settled</div></div>
+        <div class="stat"><div class="num">36-Guna</div><div class="lbl">Matching engine</div></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <span class="ribbon">Quick Search</span>
+      <h3>Find your match</h3>
+      <div class="tag">Free to browse</div>
+      <div class="qs-field">
+        <label>I'm looking for a</label>
+        <select id="qsLooking">
+          <option value="f">Bride</option>
+          <option value="m">Groom</option>
+        </select>
+      </div>
+      <div class="qs-row">
+        <div class="qs-field">
+          <label>Community</label>
+          <select id="qsSect">
+            <option value="">Any</option>
+            <option>Iyer</option><option>Iyengar (Vadakalai)</option><option>Iyengar (Thenkalai)</option>
+            <option>Madhwa</option><option>Smartha</option><option>Gurukkal</option>
+          </select>
+        </div>
+        <div class="qs-field">
+          <label>Age</label>
+          <select id="qsAge">
+            <option value="">Any</option>
+            <option value="21-25">21 – 25</option>
+            <option value="26-30">26 – 30</option>
+            <option value="31-35">31 – 35</option>
+            <option value="36-99">36 +</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-gold" style="width:100%;justify-content:center;margin-top:6px" onclick="applyQuickSearch()">Search Profiles →</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILES -->
+<section id="profiles">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Featured Profiles</span>
+      <h2>Recently joined alliances</h2>
+      <p>Hand-verified profiles from Brahmin families across India and abroad.</p>
+      <div class="divider"><span></span><span class="lotus">✿</span><span></span></div>
+    </div>
+
+    <div class="filters">
+      <select id="fGender"><option value="">All · Bride &amp; Groom</option><option value="f">Brides</option><option value="m">Grooms</option></select>
+      <select id="fSect"><option value="">All Communities</option><option>Iyer</option><option>Iyengar (Vadakalai)</option><option>Iyengar (Thenkalai)</option><option>Madhwa</option><option>Smartha</option><option>Gurukkal</option></select>
+      <select id="fStar"><option value="">All Nakshatras</option></select>
+      <select id="fCity"><option value="">All Locations</option></select>
+      <select id="fSort"><option value="recent">Recently joined</option><option value="ageA">Age: low → high</option><option value="ageD">Age: high → low</option></select>
+    </div>
+
+    <div class="profile-grid" id="profileGrid"></div>
+  </div>
+</section>
+
+<!-- MATCHING ENGINE -->
+<section id="matching">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our Signature Service</span>
+      <h2>Horoscope Matching · Guna Milan</h2>
+      <p>Enter both birth stars and rāśi to instantly compute the 36-Guna Ashtakoot score, with Nadi, Bhakoot &amp; Rajju dosha analysis.</p>
+      <div class="divider"><span></span><span class="lotus">✦</span><span></span></div>
+    </div>
+
+    <div class="match-shell">
+      <div class="match-top">
+        <div>
+          <h3>Thirumana Porutham Calculator</h3>
+          <p>Ashtakoot (36 Guna) + Rajju Porutham · for Brahmin alliances</p>
+        </div>
+        <div class="om">ॐ</div>
+      </div>
+      <div class="match-body">
+        <div class="partner-grid">
+          <div class="partner bride">
+            <div class="who">Female / Bride</div>
+            <h4><span class="dot"></span> Penn Jathagam</h4>
+            <div class="field"><label>Name (optional)</label><input id="bName" placeholder="e.g. Lakshmi"></div>
+            <div class="field"><label>Nakshatra (Birth Star)</label><select id="bStar"></select></div>
+            <div class="field"><label>Rāśi (Moon Sign)</label><select id="bRasi"></select></div>
+          </div>
+          <div class="partner groom">
+            <div class="who">Male / Groom</div>
+            <h4><span class="dot"></span> Aan Jathagam</h4>
+            <div class="field"><label>Name (optional)</label><input id="gName" placeholder="e.g. Raghavan"></div>
+            <div class="field"><label>Nakshatra (Birth Star)</label><select id="gStar"></select></div>
+            <div class="field"><label>Rāśi (Moon Sign)</label><select id="gRasi"></select></div>
+          </div>
+        </div>
+        <div class="match-actions">
+          <button class="btn btn-primary" style="padding:14px 40px" onclick="computeMatch()">✦ Calculate Compatibility</button>
+        </div>
+
+        <!-- RESULT -->
+        <div class="result" id="result">
+          <div class="result-top">
+            <div class="gauge">
+              <svg viewBox="0 0 120 120" width="170" height="170">
+                <circle cx="60" cy="60" r="52" fill="none" stroke="#F5EAD3" stroke-width="12"/>
+                <circle id="gaugeArc" cx="60" cy="60" r="52" fill="none" stroke="#C29A3B" stroke-width="12"
+                        stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"
+                        transform="rotate(-90 60 60)"/>
+              </svg>
+              <div class="score"><b id="scoreNum">0</b><small>OUT OF 36</small></div>
+            </div>
+            <div class="verdict">
+              <h3 id="verdictTitle">—</h3>
+              <p id="verdictText">—</p>
+              <span class="pill" id="verdictPill"></span>
+            </div>
+          </div>
+
+          <div class="koota-list" id="kootaList"></div>
+          <div class="dosha-flags" id="doshaFlags"></div>
+
+          <div class="disclaimer">
+            <strong>Note for the astrologer:</strong> This engine computes standard Ashtakoot Guna Milan + Rajju Porutham from Moon-star &amp; rāśi. It is a guideline tool — Dasha Sandhi, planetary placements, Mangal/Chevvai dosha and your own reading should always be considered. All koota tables live in the <code>CONFIG</code> section of the code for you to fine-tune.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Why families choose us</span>
+      <h2>Built for trust &amp; tradition</h2>
+      <div class="divider"><span></span><span class="lotus">✿</span><span></span></div>
+    </div>
+    <div class="feat-grid">
+      <div class="feat"><div class="ic">📜</div><h4>Astrologer-Verified Match</h4><p>Every interest is backed by an automatic 36-Guna check, plus optional manual review by our in-house jyotish team.</p></div>
+      <div class="feat"><div class="ic">🔒</div><h4>Privacy First</h4><p>Photos &amp; contact details are revealed only to confirmed interests. ID-based browsing protects every family.</p></div>
+      <div class="feat"><div class="ic">✅</div><h4>100% Verified Profiles</h4><p>Manual verification of every registration — community, gotra, education &amp; family background.</p></div>
+      <div class="feat"><div class="ic">🏛️</div><h4>All Brahmin Communities</h4><p>Iyer, Iyengar, Madhwa, Smartha, Gurukkal &amp; more — with gotra &amp; sub-sect filters to respect tradition.</p></div>
+      <div class="feat"><div class="ic">🤝</div><h4>Dedicated Relationship Manager</h4><p>Premium members get a personal advisor to shortlist, coordinate &amp; arrange family meetings.</p></div>
+      <div class="feat"><div class="ic">🌍</div><h4>NRI &amp; Global Profiles</h4><p>Connect with Brahmin families in the US, UK, Singapore, Australia &amp; the Gulf.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFF -->
+<section id="tariff">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Membership Plans</span>
+      <h2>Simple, honest pricing</h2>
+      <p>Browse profiles free. Upgrade to contact &amp; view full horoscopes.</p>
+      <div class="divider"><span></span><span class="lotus">✦</span><span></span></div>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h4>Free</h4>
+        <div class="price">₹0</div>
+        <div class="dur">Lifetime</div>
+        <ul>
+          <li>Create &amp; verify profile</li>
+          <li>Browse all profiles</li>
+          <li>Basic Guna match preview</li>
+          <li>Express up to 5 interests</li>
+        </ul>
+        <button class="btn btn-ghost">Get Started</button>
+      </div>
+      <div class="plan featured">
+        <span class="pop">Most Popular</span>
+        <h4>Gold</h4>
+        <div class="price">₹4,999</div>
+        <div class="dur">6 Months</div>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Unlimited contact views</li>
+          <li>Full 36-Guna + Rajju report</li>
+          <li>View photos &amp; horoscopes</li>
+          <li>Priority listing</li>
+        </ul>
+        <button class="btn btn-gold">Choose Gold</button>
+      </div>
+      <div class="plan">
+        <h4>Platinum</h4>
+        <div class="price">₹9,999</div>
+        <div class="dur">12 Months</div>
+        <ul>
+          <li>Everything in Gold</li>
+          <li>Dedicated relationship manager</li>
+          <li>Manual astrologer review</li>
+          <li>Featured profile boost</li>
+          <li>Family meeting coordination</li>
+        </ul>
+        <button class="btn btn-ghost">Choose Platinum</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Start your journey</span>
+      <h2>Create your free profile</h2>
+      <p>Takes 2 minutes. Your details stay private until you choose to share them.</p>
+    </div>
+    <div class="reg-form">
+      <div class="reg-grid">
+        <div><label>Profile created for</label><select id="rfFor"><option>Myself</option><option>Son</option><option>Daughter</option><option>Brother</option><option>Sister</option><option>Relative</option></select></div>
+        <div><label>Gender</label><select id="rfGender"><option>Female</option><option>Male</option></select></div>
+        <div><label>Full Name *</label><input id="rfName" placeholder="Enter name"></div>
+        <div><label>Date of Birth</label><input id="rfDob" type="date"></div>
+        <div><label>Community</label><select id="rfCommunity"><option>Iyer</option><option>Iyengar (Vadakalai)</option><option>Iyengar (Thenkalai)</option><option>Madhwa</option><option>Smartha</option><option>Gurukkal</option></select></div>
+        <div><label>Gotra</label><input id="rfGotra" placeholder="e.g. Bharadwaja"></div>
+        <div><label>Nakshatra</label><select id="regStar"></select></div>
+        <div><label>Rāśi</label><select id="regRasi"></select></div>
+        <div><label>Height (cm)</label><input id="rfHeight" type="number" placeholder="e.g. 165"></div>
+        <div><label>Education</label><input id="rfEdu" placeholder="e.g. B.E / M.S"></div>
+        <div><label>Profession</label><input id="rfProf" placeholder="e.g. Software Engineer"></div>
+        <div><label>City / Location</label><input id="rfCity" placeholder="e.g. Chennai"></div>
+        <div><label>Mobile Number *</label><input id="rfMobile" placeholder="+91"></div>
+        <div><label>Email</label><input id="rfEmail" placeholder="you@email.com"></div>
+        <div class="full"><label>A few words about the profile</label><input id="rfAbout" placeholder="Family background, expectations, etc."></div>
+      </div>
+      <button class="btn btn-gold" id="rfBtn" style="width:100%;justify-content:center;margin-top:18px" onclick="regSubmit()">Register Free →</button>
+      <div id="regStatus" style="margin-top:14px;text-align:center;font-size:.92rem;min-height:22px;font-weight:600"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="display:flex;gap:12px;align-items:center">
+          <svg class="mark" width="40" height="40" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" stroke="#C29A3B" stroke-width="1.5" fill="none"/><circle cx="24" cy="24" r="4" fill="#E0922F"/><path d="M24 6c4 6 4 10 0 14-4-4-4-8 0-14Z" fill="#fff"/><path d="M6 24c6-4 10-4 14 0-4 4-8 4-14 0Z" fill="#C29A3B"/></svg>
+          <div class="name" style="font-family:'Fraunces';font-size:1.3rem">Subha Muhurtham</div>
+        </div>
+        <p class="desc">An exclusive matrimony service for all Brahmin communities, with authentic astrologer-verified horoscope matching.</p>
+      </div>
+      <div><h5>Explore</h5><ul><li><a href="#profiles">Browse Profiles</a></li><li><a href="#matching">Horoscope Match</a></li><li><a href="#tariff">Membership</a></li><li><a href="#register">Register</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="#">About Us</a></li><li><a href="#">Success Stories</a></li><li><a href="#">Wedding Directory</a></li><li><a href="#">Contact</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="#">Help Centre</a></li><li><a href="#">Safety Tips</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms &amp; Conditions</a></li></ul></div>
+    </div>
+    <div class="foot-bot">© 2026 Subha Muhurtham Matrimony · Prototype design · Crafted with care for Brahmin families.</div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script>
+/* =====================================================================
+   SUPABASE CLIENT
+   ===================================================================== */
+let sb = null;
+const SB_READY = (typeof SUPABASE_URL !== 'undefined' && SUPABASE_URL && !SUPABASE_URL.includes('YOUR-PROJECT'));
+if (SB_READY && window.supabase) { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); }
+
+/* =====================================================================
+   CONFIG — Astrology lookup tables (edit here to fine-tune the engine)
+   ===================================================================== */
+const NAKSHATRAS = [
+  {n:1, name:"Ashwini",       yoni:"Horse",    gana:"Deva",     nadi:"Aadi",  rajju:"Paada"},
+  {n:2, name:"Bharani",       yoni:"Elephant", gana:"Manushya", nadi:"Madhya",rajju:"Kati"},
+  {n:3, name:"Krittika",      yoni:"Sheep",    gana:"Rakshasa", nadi:"Antya", rajju:"Udhara"},
+  {n:4, name:"Rohini",        yoni:"Serpent",  gana:"Manushya", nadi:"Antya", rajju:"Kanta"},
+  {n:5, name:"Mrigashira",    yoni:"Serpent",  gana:"Deva",     nadi:"Madhya",rajju:"Siro"},
+  {n:6, name:"Ardra",         yoni:"Dog",      gana:"Manushya", nadi:"Aadi",  rajju:"Kanta"},
+  {n:7, name:"Punarvasu",     yoni:"Cat",      gana:"Deva",     nadi:"Aadi",  rajju:"Udhara"},
+  {n:8, name:"Pushya",        yoni:"Sheep",    gana:"Deva",     nadi:"Madhya",rajju:"Kati"},
+  {n:9, name:"Ashlesha",      yoni:"Cat",      gana:"Rakshasa", nadi:"Antya", rajju:"Paada"},
+  {n:10,name:"Magha",         yoni:"Rat",      gana:"Rakshasa", nadi:"Antya", rajju:"Paada"},
+  {n:11,name:"Purva Phalguni",yoni:"Rat",      gana:"Manushya", nadi:"Madhya",rajju:"Kati"},
+  {n:12,name:"Uttara Phalguni",yoni:"Cow",     gana:"Manushya", nadi:"Aadi",  rajju:"Udhara"},
+  {n:13,name:"Hasta",         yoni:"Buffalo",  gana:"Deva",     nadi:"Aadi",  rajju:"Kanta"},
+  {n:14,name:"Chitra",        yoni:"Tiger",    gana:"Rakshasa", nadi:"Madhya",rajju:"Siro"},
+  {n:15,name:"Swati",         yoni:"Buffalo",  gana:"Deva",     nadi:"Antya", rajju:"Kanta"},
+  {n:16,name:"Vishakha",      yoni:"Tiger",    gana:"Rakshasa", nadi:"Madhya",rajju:"Udhara"},
+  {n:17,name:"Anuradha",      yoni:"Deer",     gana:"Deva",     nadi:"Madhya",rajju:"Kati"},
+  {n:18,name:"Jyeshtha",      yoni:"Deer",     gana:"Rakshasa", nadi:"Aadi",  rajju:"Paada"},
+  {n:19,name:"Mula",          yoni:"Dog",      gana:"Rakshasa", nadi:"Aadi",  rajju:"Paada"},
+  {n:20,name:"Purva Ashadha", yoni:"Monkey",   gana:"Manushya", nadi:"Madhya",rajju:"Kati"},
+  {n:21,name:"Uttara Ashadha",yoni:"Mongoose", gana:"Manushya", nadi:"Antya", rajju:"Udhara"},
+  {n:22,name:"Shravana",      yoni:"Monkey",   gana:"Deva",     nadi:"Antya", rajju:"Kanta"},
+  {n:23,name:"Dhanishta",     yoni:"Lion",     gana:"Rakshasa", nadi:"Madhya",rajju:"Siro"},
+  {n:24,name:"Shatabhisha",   yoni:"Horse",    gana:"Rakshasa", nadi:"Aadi",  rajju:"Kanta"},
+  {n:25,name:"Purva Bhadrapada",yoni:"Lion",   gana:"Manushya", nadi:"Aadi",  rajju:"Udhara"},
+  {n:26,name:"Uttara Bhadrapada",yoni:"Cow",   gana:"Manushya", nadi:"Madhya",rajju:"Kati"},
+  {n:27,name:"Revati",        yoni:"Elephant", gana:"Deva",     nadi:"Antya", rajju:"Paada"}
+];
+
+// Rāśi: 1=Mesha ... 12=Meena
+const RASIS = ["Mesha (Aries)","Rishabha (Taurus)","Mithuna (Gemini)","Kataka (Cancer)",
+  "Simha (Leo)","Kanni (Virgo)","Tula (Libra)","Vrischika (Scorpio)",
+  "Dhanusu (Sagittarius)","Makara (Capricorn)","Kumbha (Aquarius)","Meena (Pisces)"];
+
+const RASI_LORD = ["Mars","Venus","Mercury","Moon","Sun","Mercury","Venus","Mars","Jupiter","Saturn","Saturn","Jupiter"];
+// Varna by rāśi: water=Brahmin, fire=Kshatriya, earth=Vaishya, air=Shudra
+const RASI_VARNA = ["Kshatriya","Vaishya","Shudra","Brahmin","Kshatriya","Vaishya","Shudra","Brahmin","Kshatriya","Vaishya","Shudra","Brahmin"];
+const VARNA_RANK = {Brahmin:4,Kshatriya:3,Vaishya:2,Shudra:1};
+// Vashya groups by rāśi
+const RASI_VASHYA = ["Chatushpada","Chatushpada","Nara","Jalachara","Vanachara","Nara","Nara","Keeta","Nara","Jalachara","Nara","Jalachara"];
+
+// Planetary friendship
+const PFRIEND = {
+  Sun:{f:["Moon","Mars","Jupiter"],e:["Venus","Saturn"]},
+  Moon:{f:["Sun","Mercury"],e:[]},
+  Mars:{f:["Sun","Moon","Jupiter"],e:["Mercury"]},
+  Mercury:{f:["Sun","Venus"],e:["Moon"]},
+  Jupiter:{f:["Sun","Moon","Mars"],e:["Mercury","Venus"]},
+  Venus:{f:["Mercury","Saturn"],e:["Sun","Moon"]},
+  Saturn:{f:["Mercury","Venus"],e:["Sun","Moon","Mars"]}
+};
+function relation(a,b){ if(a===b)return"friend"; if(PFRIEND[a].f.includes(b))return"friend"; if(PFRIEND[a].e.includes(b))return"enemy"; return"neutral"; }
+
+// Yoni mortal-enemy pairs
+const YONI_ENEMY = [["Cow","Tiger"],["Elephant","Lion"],["Horse","Buffalo"],["Dog","Deer"],["Serpent","Mongoose"],["Monkey","Sheep"],["Cat","Rat"]];
+function yoniEnemy(a,b){ return YONI_ENEMY.some(p=>(p[0]===a&&p[1]===b)||(p[1]===a&&p[0]===b)); }
+
+/* =====================================================================
+   KOOTA CALCULATIONS
+   ===================================================================== */
+function kVarna(bR,gR){ // max 1  (bR/gR are rāśi index 1-12)
+  const score = VARNA_RANK[RASI_VARNA[gR-1]] >= VARNA_RANK[RASI_VARNA[bR-1]] ? 1 : 0;
+  return {val:score,max:1,note:`Groom ${RASI_VARNA[gR-1]} · Bride ${RASI_VARNA[bR-1]}`};
+}
+function kVashya(bR,gR){ // max 2
+  const bv=RASI_VASHYA[bR-1], gv=RASI_VASHYA[gR-1];
+  let v=1;
+  if(bv===gv) v=2;
+  else if((gv==="Nara"&&bv!=="Keeta")||(bv==="Nara"&&gv!=="Keeta")) v=1;
+  else if(bv==="Keeta"||gv==="Keeta") v=0;
+  else v=1;
+  return {val:v,max:2,note:`${gv} · ${bv}`};
+}
+function kTara(bN,gN){ // max 3  (nakshatra 1-27)
+  function ok(from,to){ let c=((to-from+27)%27)+1; let t=c%9; if(t===0)t=9; return ![3,5,7].includes(t); }
+  const d1=ok(bN,gN), d2=ok(gN,bN);
+  const v=(d1?1.5:0)+(d2?1.5:0);
+  return {val:v,max:3,note:(d1&&d2)?"Both directions auspicious":(v>0?"Partially favourable":"Tara dosha")};
+}
+function kYoni(bN,gN){ // max 4
+  const ya=NAKSHATRAS[bN-1].yoni, yb=NAKSHATRAS[gN-1].yoni;
+  let v; if(ya===yb)v=4; else if(yoniEnemy(ya,yb))v=0; else v=2;
+  return {val:v,max:4,note:`${yb} (groom) · ${ya} (bride)`};
+}
+function kGrahaMaitri(bR,gR){ // max 5
+  const lb=RASI_LORD[bR-1], lg=RASI_LORD[gR-1];
+  const r1=relation(lg,lb), r2=relation(lb,lg);
+  const set=[r1,r2].sort().join("-");
+  let v;
+  if(lg===lb) v=5;
+  else if(set==="friend-friend") v=5;
+  else if(set==="friend-neutral") v=4;
+  else if(set==="neutral-neutral") v=3;
+  else if(set==="enemy-friend") v=1;
+  else if(set==="enemy-neutral") v=0.5;
+  else v=0;
+  return {val:v,max:5,note:`Lords ${lg} · ${lb}`};
+}
+function kGana(bN,gN){ // max 6
+  const M={Deva:0,Manushya:1,Rakshasa:2};
+  // [groom][bride]
+  const T=[[6,6,1],[5,6,0],[1,0,6]];
+  const g=NAKSHATRAS[gN-1].gana, b=NAKSHATRAS[bN-1].gana;
+  return {val:T[M[g]][M[b]],max:6,note:`${g} (groom) · ${b} (bride)`};
+}
+function kBhakoot(bR,gR){ // max 7
+  const a=((gR-bR+12)%12)+1, c=((bR-gR+12)%12)+1;
+  const pair=[a,c].sort((x,y)=>x-y).join("-");
+  const bad=["2-12","5-9","6-8"];
+  const v=bad.includes(pair)?0:7;
+  return {val:v,max:7,note:v?"No Bhakoot dosha":"Bhakoot dosha (6/8, 5/9 or 2/12)"};
+}
+function kNadi(bN,gN){ // max 8
+  const na=NAKSHATRAS[bN-1].nadi, nb=NAKSHATRAS[gN-1].nadi;
+  const v=(na===nb)?0:8;
+  return {val:v,max:8,note:v?`${nb} · ${na} — different`:`Both ${na} — Nadi dosha`};
+}
+function rajju(bN,gN){
+  const ra=NAKSHATRAS[bN-1].rajju, rb=NAKSHATRAS[gN-1].rajju;
+  return {same:ra===rb, part:ra};
+}
+
+/* =====================================================================
+   UI WIRING
+   ===================================================================== */
+function fillStarSelect(el){ NAKSHATRAS.forEach(s=>{const o=document.createElement('option');o.value=s.n;o.textContent=`${s.n}. ${s.name}`;el.appendChild(o);}); }
+function fillRasiSelect(el){ RASIS.forEach((r,i)=>{const o=document.createElement('option');o.value=i+1;o.textContent=r;el.appendChild(o);}); }
+
+["bStar","gStar","regStar"].forEach(id=>fillStarSelect(document.getElementById(id)));
+["bRasi","gRasi","regRasi"].forEach(id=>fillRasiSelect(document.getElementById(id)));
+// filter star options
+(function(){const f=document.getElementById('fStar');NAKSHATRAS.forEach(s=>{const o=document.createElement('option');o.value=s.name;o.textContent=s.name;f.appendChild(o);});})();
+
+function computeMatch(){
+  const bN=+document.getElementById('bStar').value, bR=+document.getElementById('bRasi').value;
+  const gN=+document.getElementById('gStar').value, gR=+document.getElementById('gRasi').value;
+  const bName=document.getElementById('bName').value||"Bride";
+  const gName=document.getElementById('gName').value||"Groom";
+
+  const kootas=[
+    {key:"Varna",   sub:"Spiritual / ego", ...kVarna(bR,gR)},
+    {key:"Vashya",  sub:"Mutual control",  ...kVashya(bR,gR)},
+    {key:"Tara",    sub:"Health & fortune",...kTara(bN,gN)},
+    {key:"Yoni",    sub:"Intimacy nature", ...kYoni(bN,gN)},
+    {key:"Graha Maitri", sub:"Mental bond",...kGrahaMaitri(bR,gR)},
+    {key:"Gana",    sub:"Temperament",     ...kGana(bN,gN)},
+    {key:"Bhakoot", sub:"Love & prosperity",...kBhakoot(bR,gR)},
+    {key:"Nadi",    sub:"Health & progeny",...kNadi(bN,gN)}
+  ];
+  const total=kootas.reduce((s,k)=>s+k.val,0);
+  const rj=rajju(bN,gN);
+
+  // gauge
+  const circ=326.7;
+  document.getElementById('gaugeArc').style.strokeDashoffset = circ-(circ*total/36);
+  document.getElementById('gaugeArc').style.stroke = total>=24?"#5b8a3c":total>=18?"#C29A3B":"#c0392b";
+  // animate number
+  let cur=0; const target=total; const step=()=>{cur+=Math.max(0.5,(target-cur)/8); if(cur>=target)cur=target; document.getElementById('scoreNum').textContent=(Math.round(cur*10)/10); if(cur<target)requestAnimationFrame(step);}; step();
+
+  // verdict
+  let title,text,pill,pcol;
+  if(total>=32){title="Uttamam · Excellent Match";text="A highly auspicious union with strong harmony across the kootas.";pill="Excellent · "+total+"/36";pcol="background:rgba(91,138,60,.18);color:#3f5a22";}
+  else if(total>=24){title="Madhyamam · Very Good";text="A favourable match. The marriage is generally recommended.";pill="Very Good · "+total+"/36";pcol="background:rgba(194,154,59,.2);color:#8a6a1c";}
+  else if(total>=18){title="Average · Acceptable with Care";text="Acceptable, but review the dosha flags below with an astrologer before deciding.";pill="Average · "+total+"/36";pcol="background:rgba(224,146,47,.2);color:#a8590f";}
+  else{title="Not Recommended";text="The score is below the traditional threshold. A detailed manual reading is strongly advised.";pill="Low · "+total+"/36";pcol="background:rgba(192,57,43,.16);color:#a02c1d";}
+  document.getElementById('verdictTitle').textContent=title;
+  document.getElementById('verdictText').textContent=text;
+  const vp=document.getElementById('verdictPill'); vp.textContent=pill; vp.setAttribute('style',pcol);
+
+  // kootas
+  const kl=document.getElementById('kootaList'); kl.innerHTML="";
+  kootas.forEach(k=>{
+    const dosha=(k.val===0);
+    const d=document.createElement('div'); d.className="koota"+(dosha?" dosha":"");
+    d.innerHTML=`<div class="kh"><span class="kn">${k.key}<small>${k.sub}</small></span><span class="kv">${k.val} / ${k.max}</span></div>
+      <div class="bar"><i style="width:0%"></i></div><div class="note">${k.note}</div>`;
+    kl.appendChild(d);
+    setTimeout(()=>{d.querySelector('.bar i').style.width=(k.val/k.max*100)+"%";},60);
+  });
+
+  // dosha flags
+  const flags=[];
+  const nadi=kootas.find(k=>k.key==="Nadi");
+  const bha=kootas.find(k=>k.key==="Bhakoot");
+  if(nadi.val===0) flags.push(["warn","⚠","<strong>Nadi Dosha</strong> — both share the same Nadi. Considered a major dosha affecting health & progeny; needs careful review / parihara."]);
+  else flags.push(["ok","✓","<strong>No Nadi Dosha</strong> — the most important koota is clear."]);
+  if(bha.val===0) flags.push(["warn","⚠","<strong>Bhakoot Dosha</strong> — rāśi positions form 6/8, 5/9 or 2/12. Review for prosperity & longevity."]);
+  else flags.push(["ok","✓","<strong>No Bhakoot Dosha</strong> — rāśi compatibility is favourable."]);
+  if(rj.same) flags.push(["warn","⚠",`<strong>Rajju Dosha</strong> — both stars fall in the same Rajju (${rj.part}). In the Tamil tradition this is a key porutham to avoid.`]);
+  else flags.push(["ok","✓",`<strong>Rajju Porutham present</strong> — stars fall in different Rajju (${NAKSHATRAS[bN-1].rajju} · ${NAKSHATRAS[gN-1].rajju}).`]);
+
+  const df=document.getElementById('doshaFlags'); df.innerHTML="";
+  flags.forEach(f=>{const e=document.createElement('div');e.className="flag "+f[0];e.innerHTML=`<span class="ic">${f[1]}</span><span>${f[2]}</span>`;df.appendChild(e);});
+
+  document.getElementById('result').classList.add('show');
+  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* =====================================================================
+   SAMPLE PROFILES
+   ===================================================================== */
+const SECTS=["Iyer","Iyengar (Vadakalai)","Iyengar (Thenkalai)","Madhwa","Smartha","Gurukkal"];
+const GOTRAS=["Bharadwaja","Kashyapa","Vatsa","Atri","Kaundinya","Srivatsa","Harita","Vishwamitra","Gautama","Sandilya"];
+const CITIES=["Chennai","Bengaluru","Coimbatore","Madurai","Hyderabad","Mumbai","Trichy","Salem","USA (NJ)","Singapore"];
+const PROF_F=["Software Engineer","Doctor (MBBS)","Chartered Accountant","Bank Officer","Architect","Teacher","Data Analyst","Dentist"];
+const PROF_M=["Software Architect","Mechanical Engineer","Chartered Accountant","Doctor (MD)","Civil Engineer","Business Owner","Data Scientist","Lawyer"];
+const EDU_F=["B.E / B.Tech","M.B.B.S","C.A","M.Com","B.Arch","M.Sc","M.B.A","B.D.S"];
+const EDU_M=["M.S (USA)","B.E / B.Tech","C.A","M.D","M.Tech","M.B.A","Ph.D","LLB"];
+const FN=["Lakshmi","Anusha","Divya","Keerthana","Sandhya","Meenakshi","Aishwarya","Gayathri","Shruthi","Vaishnavi","Raghavan","Srinivasan","Karthik","Aravind","Vignesh","Hari","Sriram","Balaji","Mahesh","Nandakumar"];
+
+function rand(a){return a[Math.floor(Math.random()*a.length)];}
+function makeProfiles(){
+  const arr=[]; let idn=181400;
+  for(let i=0;i<12;i++){
+    const g=i%2===0?"f":"m";
+    idn+= Math.floor(Math.random()*7)+3;
+    const star=rand(NAKSHATRAS);
+    const age=g==="f"?22+Math.floor(Math.random()*10):25+Math.floor(Math.random()*11);
+    arr.push({
+      id:(g==="f"?"GI":"BI")+idn,
+      gender:g,
+      name:g==="f"?rand(FN.slice(0,10)):rand(FN.slice(10)),
+      age, height:(g==="f"?150:165)+Math.floor(Math.random()*22),
+      sect:rand(SECTS), gotra:rand(GOTRAS),
+      star:star.name, rasi:rand(RASIS).split(" (")[0],
+      edu:g==="f"?rand(EDU_F):rand(EDU_M),
+      prof:g==="f"?rand(PROF_F):rand(PROF_M),
+      city:rand(CITIES),
+      income:(g==="f"?6:9)+Math.floor(Math.random()*18)+" LPA",
+      joined:i
+    });
+  }
+  return arr;
+}
+const DEMO_PROFILES=makeProfiles();
+let PROFILES=DEMO_PROFILES;
+
+function profileCard(p){
+  const init=p.name[0];
+  return `<div class="pcard" onclick='openProfile(${JSON.stringify(p)})'>
+    <div class="avatar ${p.gender}">
+      <span class="id-badge">${p.id}</span>
+      <span class="verified">✓ Verified</span>
+      <span class="init">${init}</span>
+    </div>
+    <div class="body">
+      <h4>${p.name}, ${p.age}</h4>
+      <div class="meta">${p.height} cm · ${p.edu} · ${p.prof}</div>
+      <div class="chips">
+        <span class="chip gold">${p.sect}</span>
+        <span class="chip">${p.star}</span>
+        <span class="chip">${p.gotra} gotra</span>
+      </div>
+      <div class="foot"><span class="loc">📍 ${p.city}</span><button>View ›</button></div>
+    </div>
+  </div>`;
+}
+
+function renderProfiles(){
+  const g=document.getElementById('fGender').value;
+  const s=document.getElementById('fSect').value;
+  const st=document.getElementById('fStar').value;
+  const c=document.getElementById('fCity').value;
+  const sort=document.getElementById('fSort').value;
+  let list=PROFILES.filter(p=>(!g||p.gender===g)&&(!s||p.sect===s)&&(!st||p.star===st)&&(!c||p.city===c));
+  if(sort==="ageA")list.sort((a,b)=>a.age-b.age);
+  else if(sort==="ageD")list.sort((a,b)=>b.age-a.age);
+  else list.sort((a,b)=>a.joined-b.joined);
+  const grid=document.getElementById('profileGrid');
+  grid.innerHTML=list.length?list.map(profileCard).join(""):'<div class="empty">No profiles match these filters. Try widening your search.</div>';
+}
+// populate city filter (rebuildable)
+function rebuildCityFilter(){
+  const f=document.getElementById('fCity');
+  const cur=f.value;
+  f.innerHTML='<option value="">All Locations</option>';
+  [...new Set(PROFILES.map(p=>p.city).filter(Boolean))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;f.appendChild(o);});
+  f.value=cur;
+}
+rebuildCityFilter();
+['fGender','fSect','fStar','fCity','fSort'].forEach(id=>document.getElementById(id).addEventListener('change',renderProfiles));
+renderProfiles();
+
+/* Load approved profiles from the database (falls back to demo data) */
+async function loadPublicProfiles(){
+  if(!SB_READY||!sb) return;
+  try{
+    const {data,error}=await sb.from('public_profiles').select('*');
+    if(error||!data||!data.length) return; // keep demo data if none approved yet
+    PROFILES=data.map((r,i)=>({
+      id:(r.gender==='Male'?'BI':'GI')+String(r.id).replace(/\D/g,'').slice(0,6),
+      gender:r.gender==='Male'?'m':'f',
+      name:r.full_name||'Member',
+      age:r.age||'—',
+      height:r.height_cm||'—',
+      sect:r.community||'—',
+      gotra:r.gotra||'—',
+      star:r.nakshatra||'—',
+      rasi:r.rasi||'—',
+      edu:r.education||'—',
+      prof:r.profession||'—',
+      city:r.city||'—',
+      income:'—',
+      joined:i
+    }));
+    rebuildCityFilter();
+    renderProfiles();
+  }catch(e){ console.warn('Profile load skipped:',e.message); }
+}
+loadPublicProfiles();
+
+function applyQuickSearch(){
+  document.getElementById('fGender').value=document.getElementById('qsLooking').value;
+  document.getElementById('fSect').value=document.getElementById('qsSect').value||"";
+  renderProfiles();
+  document.getElementById('profiles').scrollIntoView({behavior:'smooth'});
+}
+
+function openProfile(p){
+  const card=document.getElementById('modalCard');
+  card.innerHTML=`
+    <div class="modal-hero ${p.gender}">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <div class="av">${p.name[0]}</div>
+      <div>
+        <div class="mid">${p.id} · ✓ Verified</div>
+        <h3>${p.name}, ${p.age}</h3>
+        <div style="color:var(--ink-soft);font-size:.88rem">${p.prof} · ${p.city}</div>
+      </div>
+    </div>
+    <div class="modal-detail">
+      <div class="detail-row"><span class="k">Community</span><span class="v">${p.sect}</span></div>
+      <div class="detail-row"><span class="k">Gotra</span><span class="v">${p.gotra}</span></div>
+      <div class="detail-row"><span class="k">Nakshatra</span><span class="v">${p.star}</span></div>
+      <div class="detail-row"><span class="k">Rāśi</span><span class="v">${p.rasi}</span></div>
+      <div class="detail-row"><span class="k">Height</span><span class="v">${p.height} cm</span></div>
+      <div class="detail-row"><span class="k">Education</span><span class="v">${p.edu}</span></div>
+      <div class="detail-row"><span class="k">Profession</span><span class="v">${p.prof}</span></div>
+      <div class="detail-row"><span class="k">Income</span><span class="v">${p.income}</span></div>
+      <div class="detail-row"><span class="k">Location</span><span class="v">${p.city}</span></div>
+      <button class="btn btn-gold" onclick="alert('Upgrade to Gold to view contact details and run a full horoscope match.')">🔒 Express Interest &amp; View Contact</button>
+    </div>`;
+  document.getElementById('modal').classList.add('show');
+}
+function closeModal(){document.getElementById('modal').classList.remove('show');}
+function closeNav(){document.getElementById('navlist').classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==="Escape")closeModal();});
+
+/* =====================================================================
+   REGISTRATION → SUPABASE
+   ===================================================================== */
+function val(id){const el=document.getElementById(id);return el?el.value.trim():'';}
+async function regSubmit(){
+  const status=document.getElementById('regStatus');
+  const btn=document.getElementById('rfBtn');
+  const sName=val('regStar'), rName=val('regRasi');
+  const rec={
+    created_for:val('rfFor'), gender:val('rfGender'), full_name:val('rfName'),
+    dob:val('rfDob')||null, community:val('rfCommunity'), gotra:val('rfGotra'),
+    nakshatra: sName?NAKSHATRAS[+sName-1].name:null,
+    rasi: rName?RASIS[+rName-1]:null,
+    height_cm: parseInt(val('rfHeight'))||null,
+    education:val('rfEdu'), profession:val('rfProf'), city:val('rfCity'),
+    mobile:val('rfMobile'), email:val('rfEmail'), about:val('rfAbout')
+  };
+  if(!rec.full_name||!rec.mobile){ status.style.color='#FFD9A0'; status.textContent='Please enter at least Full Name and Mobile Number.'; return; }
+  if(!SB_READY||!sb){ status.style.color='#FFD9A0'; status.textContent='Demo mode — connect your Supabase database (see README.md) to save registrations.'; return; }
+  btn.disabled=true; status.style.color='#FFE9C9'; status.textContent='Submitting…';
+  try{
+    const {error}=await sb.from('registrations').insert([rec]);
+    if(error) throw error;
+    status.style.color='#B7E8A8';
+    status.textContent='✓ Registration received! Your profile will appear after admin approval.';
+    ['rfName','rfDob','rfGotra','rfHeight','rfEdu','rfProf','rfCity','rfMobile','rfEmail','rfAbout'].forEach(id=>{const e=document.getElementById(id);if(e)e.value='';});
+  }catch(e){
+    status.style.color='#FFB3A8';
+    status.textContent='Could not save: '+e.message;
+  }finally{ btn.disabled=false; }
+}
+
+// sensible default for the matching demo
+document.getElementById('bStar').value=4; document.getElementById('bRasi').value=2;
+document.getElementById('gStar').value=13; document.getElementById('gRasi').value=6;
+</script>
+</body>
+</html>
